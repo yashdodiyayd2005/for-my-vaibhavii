@@ -1,0 +1,19 @@
+header{
+      background-color:rgb(219, 149, 149);
+    border-style: double;
+    border-color: black;
+    border-width: 8px;
+    border-radius:5px;
+    padding: 30px;
+    font-size: 20PX;
+}
+
+span{
+    font-style:inherit;
+    font-weight: bolder;
+}
+
+span.secondary{
+    font-style:oblique;
+    font-weight: bold;
+}
